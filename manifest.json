@@ -1,0 +1,19 @@
+{
+  "manifest_version": 2,
+  "name": "BibTeX Copy",
+  "version": "1.0.0",
+  "description": "快速复制选中文章的BibTeX到剪贴板",
+  "author": "Your Name",
+  "homepage_url": "https://github.com/yourusername/zotero-bibtex-copy",
+  "applications": {
+    "zotero": {
+      "id": "bibtex-copy@zotero.org",
+      "update_url": "https://raw.githubusercontent.com/yourusername/zotero-bibtex-copy/main/updates.json",
+      "strict_min_version": "7.0.0",
+      "strict_max_version": "7.*"
+    }
+  },
+  "legacy": {
+    "type": "bootstrap"
+  }
+}

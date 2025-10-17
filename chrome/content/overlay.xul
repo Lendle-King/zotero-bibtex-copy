@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<overlay id="bibtex-copy-overlay"
+         xmlns="http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul">
+
+  <menupopup id="zotero-itemmenu">
+    <menuseparator id="bibtex-copy-separator"/>
+    <menuitem id="bibtex-copy-menuitem"
+              class="menuitem-iconic"
+              label="复制BibTeX到剪贴板"
+              oncommand="BibTeXCopy.copyBibTeXToClipboard(window);"/>
+  </menupopup>
+
+  <keyset id="mainKeyset">
+    <key id="bibtex-copy-key" key="B" modifiers="accel shift"
+         oncommand="BibTeXCopy.copyBibTeXToClipboard(window);"/>
+  </keyset>
+
+</overlay>
